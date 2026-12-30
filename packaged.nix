@@ -65,7 +65,6 @@ in
     fedora-white-mountains = "${fedora}/the-white-mountains-nh.png";
     system76-old-man-smoked-his-pipe = "${system76}/System76-Old_Man_Smoked_His_Pipe-by_Ian_Hex_of_LightSweep.jpg";
     kde-altai = "${kde}/Altai/contents/images/5120x2880.png";
-    kde-kay = "${kde}/Kay/contents/images_dark/5120x2880.png";
     elementary-viktor-forgacs = "${elementary}/Viktor Forgacs.jpg";
     budgie-waves-midnight = "${budgie}/waves-midnight.jxl";
     budgie-abstract-spiral = "${budgie}/abstract-spiral.jxl";
@@ -74,8 +73,6 @@ in
     pop-carina-nebula = "${pop}/nasa-89127.jpg";
     pop-jellyfish = "${pop}/ng-32703.jpg";
     pop-bubble-nebula = "${pop}/nasa-89125.jpg";
-    cosmic-otherworldly-earth = "${cosmic}/otherworldly_earth_nasa_ISS064-E-29444.jpg";
-    cosmic-phytoplankton-bloom = "${cosmic}/phytoplankton_bloom_nasa_oli2_20240121.jpg";
     lomiri-kleiber = "${lomiri-wp}/Kleiber_by_Lukas_Baubkus.jpg";
     fedora-old-wood = "${fedora}/old-wood.png";
     nixos-binary-white = "${nixos "binary-white"}/4096x4096.png";
@@ -157,5 +154,7 @@ in
     nixos-binary-black = "${nixos "binary-black"}/nix-wallpaper-binary-black.png";
     nixos-gear = "${nixos "gear"}/nix-wallpaper-gear.png";
     ubuntu-cathedrale-marie-reine-du-monde = "${ubuntu.bionic}/Cathédrale_Marie-Rheine-du-Monde_by_Thierry_Pon.jpg";
+    cosmic-otherworldly-earth = "${cosmic}/otherworldly_earth_nasa_ISS064-E-29444.jpg";
+    kde-kay = "${kde}/Kay/contents/images_dark/5120x2880.png";
   };
 }

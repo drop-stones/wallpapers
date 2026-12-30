@@ -45,7 +45,6 @@ Licenses:
 | [day/pink-winter-morning.jpg](day/pink-winter-morning.jpg) | Рожевий ранок в Ґорґанах | Vitalii Bashkatov | CC BY-SA 4.0 | [wikimedia](https://commons.wikimedia.org/wiki/File:%D0%A0%D0%BE%D0%B6%D0%B5%D0%B2%D0%B8%D0%B9_%D1%80%D0%B0%D0%BD%D0%BE%D0%BA_%D0%B2_%D2%90%D0%BE%D1%80%D2%91%D0%B0%D0%BD%D0%B0%D1%85.jpg) |
 | [day/still-mountain-lake.jpg](day/still-mountain-lake.jpg) | still surface mountain lake reflects | unknown | CC0 (rawpixel public domain) | [rawpixel](https://www.rawpixel.com/image/3287675/free-photo-image-india-alps-azure-sky) |
 | [day/sunset-beach.jpg](day/sunset-beach.jpg) | Sunset Beach | Ian Livesey | CC0 1.0 | [stocksnap](https://stocksnap.io/photo/sunset-beach-IDEUVDPV0Y) |
-| [day/tok-sunset.jpg](day/tok-sunset.jpg) | Puesta de sol, Tok, Alaska, Estados Unidos, 2017-08-28, DD 189-191 HDR | Diego Delso | CC BY-SA 4.0 | [wikimedia](https://commons.wikimedia.org/wiki/File:Puesta_de_sol,_Tok,_Alaska,_Estados_Unidos,_2017-08-28,_DD_189-191_HDR.jpg) |
 | [day/waves-on-rocks.jpg](day/waves-on-rocks.jpg) | Waves at La Corniche | Christian Ferrer | CC BY 4.0 | [wikimedia](https://commons.wikimedia.org/wiki/File:Waves_at_La_Corniche.jpg) |
 
 ## night
@@ -71,5 +70,6 @@ Licenses:
 | [night/stars-galaxy-reichmuth.jpg](night/stars-galaxy-reichmuth.jpg) | Stars Galaxy | Dino Reichmuth | CC0 1.0 | [stocksnap](https://stocksnap.io/photo/stars-galaxy-0V5X4BLBVW) |
 | [night/stars-night-sky.jpg](night/stars-night-sky.jpg) | Stars night sky | unknown | CC0 (rawpixel public domain) | [rawpixel](https://www.rawpixel.com/image/3285418/free-photo-image-universe-galaxy-astronomy) |
 | [night/stars-sky.jpg](night/stars-sky.jpg) | Stars Sky | Patrick Fore | CC0 1.0 | [stocksnap](https://stocksnap.io/photo/stars-sky-QEMARDUP9S) |
+| [night/tok-sunset.jpg](night/tok-sunset.jpg) | Puesta de sol, Tok, Alaska, Estados Unidos, 2017-08-28, DD 189-191 HDR | Diego Delso | CC BY-SA 4.0 | [wikimedia](https://commons.wikimedia.org/wiki/File:Puesta_de_sol,_Tok,_Alaska,_Estados_Unidos,_2017-08-28,_DD_189-191_HDR.jpg) |
 | [night/trees-mountains-starry-sky.jpg](night/trees-mountains-starry-sky.jpg) | Trees, mountains starry night sky | unknown | CC0 (rawpixel public domain) | [rawpixel](https://www.rawpixel.com/image/3285125/free-photo-image-night-space-starry-sky) |
 
