@@ -30,7 +30,6 @@ let
   gnome = "${gnome-backgrounds}/share/backgrounds/gnome"; # CC BY-SA 3.0
   lomiri-wp = "${lomiri.lomiri-wallpapers}/share/wallpapers"; # CC BY-SA 3.0
   adapta = "${adapta-backgrounds}/share/backgrounds/adapta"; # CC BY-SA 4.0 / GPL 2.0
-  fedora33 = "${fedora-backgrounds.f33}/share/backgrounds/f33/default"; # CC BY-SA 4.0
   # nixos-artwork: CC BY-SA 4.0
   nixos = name: "${nixos-artwork.wallpapers.${name}}/share/wallpapers/${name}/contents/images";
 
@@ -112,11 +111,8 @@ in
     cosmic-tarantula-nebula = "${cosmic}/tarantula_nebula_nasa_PIA23646.jpg";
     fedora-night-sky = "${fedora}/night-sky.jpg";
     fedora-scituate-lighthouse = "${fedora}/scituate-lighthouse.png";
-    pop-bridge-lights = "${pop}/tony-webster-97532.jpg";
     lomiri-infinite-sea = "${lomiri-wp}/Infinite-Sea_by_Aury88.jpg";
     adapta-tri-fadeno = "${adapta}/tri-fadeno.jpg";
-    fedora-f33-night = "${fedora33}/f33-04-night.png";
-    nixos-binary-blue = "${nixos "binary-blue"}/4096x4096.png";
     ubuntu-stargazing = "${ubuntu.eoan}/Stargazing_by_Marcel_Kächele.jpg";
     ubuntu-sky-sparkles = "${ubuntu.eoan}/Sky_Sparkles_by_Joe_Thompson.jpg";
     ubuntu-northern-lights-mizuno = "${ubuntu.noble}/Northan_lights_by_mizuno.webp";
@@ -133,7 +129,6 @@ in
     ubuntu-luce-e-ombra = "${ubuntu.stonking}/Luce_e_Ombra_by_jacop02169.png";
     ubuntu-michin-acuarium = "${ubuntu.stonking}/michin_acuarium_by_jarsoca99.jpg";
     ubuntu-moss-inflorescence = "${ubuntu.wily}/Moss_inflorescence_by_carmelo75.jpg";
-    ubuntu-black-hole = "${ubuntu.xenial}/Black_hole_by_Marek_Koteluk.jpg";
     ubuntu-cielo-estrellado = "${ubuntu.xenial}/Cielo_estrellado_by_Eduardo_Diez_Viñuela.jpg";
     elementary-morskie-oko = "${elementary}/Morskie Oko.jpg";
     elementary-snow-capped-mountain = "${elementary}/Snow-Capped Mountain.jpg";
@@ -141,12 +136,8 @@ in
     fedora-amboseli-sunset = "${fedora}/ambosli-sunset.jpg";
     fedora-groyne-lighthouse = "${fedora}/groyne-lighthouse-before-dawn.jpg";
     gnome-curvy = "${gnome}/curvy-d.jxl";
-    budgie-saturnian-profile = "${budgie}/saturnian-profile.jxl";
     pop-radio-telescope = "${pop}/galen-crout-175291.jpg";
-    pop-moon = "${pop}/tim-mccartney-39907.jpg";
-    pop-lunar-surface = "${pop}/nasa-45068.jpg";
     pop-fractal-mountains = "${pop}/kate-hazen-fractal-mountains.png";
-    pop-hp-digital-planet = "${pop-hp}/digital-planet-navy.png";
     pop-hp-tesseract = "${pop-hp}/tesseract-navy.png";
     pop-hp-particle-field = "${pop-hp}/particle-field-navy+teal.png";
     cosmic-webb-inspired = "${cosmic}/webb-inspired-wallpaper-system76.jpg";
@@ -154,7 +145,6 @@ in
     nixos-binary-black = "${nixos "binary-black"}/nix-wallpaper-binary-black.png";
     nixos-gear = "${nixos "gear"}/nix-wallpaper-gear.png";
     ubuntu-cathedrale-marie-reine-du-monde = "${ubuntu.bionic}/Cathédrale_Marie-Rheine-du-Monde_by_Thierry_Pon.jpg";
-    cosmic-otherworldly-earth = "${cosmic}/otherworldly_earth_nasa_ISS064-E-29444.jpg";
     kde-kay = "${kde}/Kay/contents/images_dark/5120x2880.png";
   };
 }
