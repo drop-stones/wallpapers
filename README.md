@@ -45,6 +45,7 @@ nix run github:drop-stones/wallpapers#pick-wallpaper -- ./result night
 ## License
 
 This repository holds other people's work under several licenses (CC0, CC BY,
-CC BY-SA and U.S. Government works in the public domain). The license, author and source of each image are listed in
-[SOURCES.md](SOURCES.md), and those of the packaged images in the package
-they come from; follow the license of each image when you reuse it.
+CC BY-SA, the Unsplash License and U.S. Government works in the public domain).
+The license, author and source of each image are listed in
+[SOURCES.md](SOURCES.md), and those of the packaged images in the package they
+come from; follow the license of each image when you reuse it.
